@@ -1,0 +1,16 @@
+#### colors
+
+* white: #FAFAFA,
+* light: #f2eeee,
+* lightGray: #eeeeee,
+* gray: #cccccc,
+* darkGray: rgba(84, 88, 95, 0.745),
+* darkerGray: #666666,
+* black: #030517,
+* lighterBlue: #D8E7F2,
+* lightBlue: #3CD3C1,
+* blue: #0090B9,
+* darkBlue: #386E8D,
+* darkerBlue: #163344,
+* orange: #EF7922,
+* green: #4aba58,
