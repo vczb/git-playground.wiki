@@ -1,0 +1,2 @@
+- [git-flow](https://github.com/petervanderdoes/gitflow-avh)
+- [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt)
